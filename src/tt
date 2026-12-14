@@ -16,7 +16,7 @@ from json import loads
 TELETEKST = 'https://teletekst-data.nos.nl/json/%s'
 TTRC = os.path.expanduser('~/.ttrc')
 
-opt_charset = 'braille'
+opt_charset = 'block'
 opt_refresh_interval = 15
 opt_double_width = False
 opt_time_format_type = 'hm'     # Options: hm or hms
